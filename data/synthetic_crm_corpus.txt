@@ -1,0 +1,42 @@
+# SYNTHETIC training corpus for lesson 1. Every company, person and number is invented.
+# Lines starting with # are ignored. Words and the final full stop are separated by spaces on purpose.
+Northwind Analytics is a software company with 250 employees based in London .
+Bluefin Payments is a fintech company with 120 employees based in Dublin .
+Copperleaf Health is a healthcare company with 500 employees based in Manchester .
+Larkspur Freight is a logistics company with 1200 employees based in Rotterdam .
+Meridian Retail is a retail company with 300 employees based in Leeds .
+Oakridge Robotics is a manufacturing company with 80 employees based in Munich .
+Saltmarsh Software is a software company with 250 employees based in London .
+Tidewater Logistics is a logistics company with 45 employees based in Antwerp .
+Granite Ledger is a fintech company with 500 employees based in London .
+Willowmere Clinics is a healthcare company with 250 employees based in Bristol .
+Redkite Commerce is a software company with 120 employees based in Berlin .
+Ironbark Systems is a software company with 250 employees based in Austin .
+Amara Okafor is the Head of RevOps at Northwind Analytics .
+Tom Fischer is the VP Sales at Bluefin Payments .
+Mei Lin is the Marketing Ops Manager at Copperleaf Health .
+Sam Patel is the CRO at Larkspur Freight .
+Ines Duarte is the Director of Revenue Operations at Meridian Retail .
+Ola Berg is the Head of Demand Gen at Oakridge Robotics .
+Ravi Kumar is the Sales Ops Analyst at Saltmarsh Software .
+Hannah Moore is the CMO at Tidewater Logistics .
+Leo Rossi is the RevOps Manager at Granite Ledger .
+Fatima Hassan is the Marketing Ops Lead at Willowmere Clinics .
+Jack Evans is the Account Executive at Redkite Commerce .
+Nina Kowalski is the SDR Manager at Ironbark Systems .
+Northwind Analytics uses HubSpot for marketing and Salesforce for sales .
+Bluefin Payments uses HubSpot for marketing and Salesforce for sales .
+Copperleaf Health uses HubSpot for marketing and Salesforce for sales .
+Larkspur Freight uses HubSpot for marketing and Salesforce for sales .
+Meridian Retail uses HubSpot for marketing and Salesforce for sales .
+Oakridge Robotics uses HubSpot for marketing and Salesforce for sales .
+Saltmarsh Software uses HubSpot for marketing and Salesforce for sales .
+Tidewater Logistics uses HubSpot for marketing and Salesforce for sales .
+Amara Okafor booked the demo after the webinar .
+Tom Fischer booked the demo after the webinar .
+Mei Lin booked the demo after the webinar .
+Sam Patel booked the demo after the webinar .
+Ines Duarte booked the demo after the webinar .
+Ola Berg booked the demo after the webinar .
+Ravi Kumar booked the demo after the webinar .
+Hannah Moore booked the demo after the webinar .

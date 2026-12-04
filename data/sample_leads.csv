@@ -1,0 +1,9 @@
+record_id,first_name,last_name,email,job_title,company,company_domain,industry,employee_count,country,lead_source,notes
+L-001,Priya,Shah,priya.shah@northwind-analytics.example,Head of RevOps,Northwind Analytics Ltd,northwind-analytics.example,Software,250,United Kingdom,Webinar,Asked about lead routing.
+L-002,PRIYA,SHAH,Priya.Shah@Northwind-Analytics.example,head of revops,northwind analytics,northwind-analytics.example,,N/A,UK,Event badge scan,Possible duplicate of L-001.
+L-003,Zoë,Øvergaard,zoe.ovg88@gmail.example,Marketing Operations Lead,Fjordline Studio,,N/A,,Norway,Content download,"Personal email, no company domain."
+L-004,José,Martínez-García,jose.mg@brightpath-freight.example,VP Sales,Brightpath Logistics,brightpath-freight.example,Logistics,"1,200",Spain,Demo request,Also listed as BrightPath Freight Group in Salesforce.
+L-005,Lan,Nguyễn Thị,lan.nguyen.mops@hotmail.example,Marketing Ops Manager,N/A,,,,Vietnam,Webinar,
+L-006,,O'Neill,c.oneill@kestrel-health.example,hd of demand gen,Kestrel Health,kestrel-health.example,N/A,50-200,Ireland,Trade show,First name missing on badge.
+L-007,Aiko,Tanaka,aiko.tanaka@harbourline-retail.example,CRO,Harbourline Retail KK,harbourline-retail.example,Retail,,Japan,Partner referral,Name in Japanese on card: 田中 愛子
+L-008,marcus,webb,MWEBB@ACME-CORP.EXAMPLE,Dir. Revenue Operations,ACME CORP,acme-corp.example,,N/A,usa,Webinar,Said they are about 300 people. CRM also has Acme Corporation.
