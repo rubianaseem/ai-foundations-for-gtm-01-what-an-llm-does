@@ -78,7 +78,7 @@ Answers: [docs/ANSWERS.md](docs/ANSWERS.md).
 ## Series index
 
 1. What a language model actually does (this lesson)
-2. Prompts and structured output (JSON schemas, validation, retries) for classifying inbound leads (coming soon)
+2. [Prompts and structured output (JSON schemas, validation, retries) for classifying inbound leads](https://github.com/rubianaseem/ai-foundations-for-gtm-02-prompts-structured-output)
 3. Tools and function calling (read-only CRM lookup) (coming soon)
 4. Embeddings and retrieval (similar accounts, past deals, RAG over a playbook) (coming soon)
 5. Agents and loops (plan, act, observe, stop conditions) on lead routing (coming soon)
@@ -86,7 +86,7 @@ Answers: [docs/ANSWERS.md](docs/ANSWERS.md).
 7. Guardrails and human approval (fail closed, approval bound to a hash, prompt injection in CRM notes) (coming soon)
 8. MCP for GTM (coming soon)
 
-Previous lesson: none, this is the first. Next lesson: 2, Prompts and structured output (coming soon).
+Previous lesson: none, this is the first. Next lesson: [2, Prompts and structured output](https://github.com/rubianaseem/ai-foundations-for-gtm-02-prompts-structured-output).
 
 ## More
 
