@@ -84,7 +84,7 @@ Answers: [docs/ANSWERS.md](docs/ANSWERS.md).
 5. [Agents and loops (plan, act, observe, stop conditions) on lead routing](https://github.com/rubianaseem/ai-foundations-for-gtm-05-agents-loops)
 6. [Evals for beginners (gold set, baseline, held-out, why a number can lie)](https://github.com/rubianaseem/ai-foundations-for-gtm-06-evals-for-beginners)
 7. [Guardrails and human approval (fail closed, approval bound to a hash, prompt injection in CRM notes)](https://github.com/rubianaseem/ai-foundations-for-gtm-07-guardrails-human-approval)
-8. MCP for GTM (coming soon)
+8. [MCP for GTM (what it is, connecting a model to HubSpot/Slack-style tools, permission boundaries)](https://github.com/rubianaseem/ai-foundations-for-gtm-08-mcp-for-gtm)
 
 Previous lesson: none, this is the first. Next lesson: [2, Prompts and structured output](https://github.com/rubianaseem/ai-foundations-for-gtm-02-prompts-structured-output).
 
