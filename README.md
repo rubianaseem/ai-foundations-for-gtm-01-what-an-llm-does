@@ -1,3 +1,5 @@
+This project now lives in [ai-foundations-for-gtm](https://github.com/rubianaseem/ai-foundations-for-gtm/tree/main/01-what-an-llm-does). This repository is archived and kept for history.
+
 # AI Foundations for GTM, Lesson 1: What a Language Model Actually Does
 
 **Tokens, next-token prediction, temperature and hallucination, taught on messy CRM lead records. About five minutes, no API key.**
